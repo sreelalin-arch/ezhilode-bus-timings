@@ -1,0 +1,11 @@
+{
+ "name": "ezhilode-bus-timings",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Ezhilode bus timings (PWA, Android-ready via Capacitor)",
+ "scripts": {
+  "serve": "npx serve www",
+  "sync": "npx cap sync android",
+  "android": "npx cap open android"
+ }
+}
