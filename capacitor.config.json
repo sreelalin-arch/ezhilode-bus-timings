@@ -1,8 +1,0 @@
-{
- "appId": "in.ezhilode.bustimings",
- "appName": "Ezhilode Bus Timings",
- "webDir": "www",
- "android": {
-  "backgroundColor": "#010309"
- }
-}
